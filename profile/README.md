@@ -7,7 +7,7 @@
   <a href="https://ams-fixin.com"><img src="https://img.shields.io/badge/Try_fixin_Web-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Try fixin Web" /></a>
   <a href="https://www.youtube.com/@amsolutions-sea"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://instagram.com/ams_sea"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:matt@amsolutions-sea.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:engineering@amsolutions-sea.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ## 👋 We're AM Solutions
@@ -20,7 +20,7 @@ So we build **fixin** end to end: the iPhone, Android, Windows and web apps, the
 - 🔧 &nbsp;Flagship: **fixin**, repair diagnosis from a photo
 - 🧠 &nbsp;Focus: on-device ML, computer vision and cross-platform apps
 - 👤 &nbsp;Founder: [Matt McLellan](https://github.com/MatthewMcLellan)
-- 📫 &nbsp;Say hi: [matt@amsolutions-sea.com](mailto:matt@amsolutions-sea.com)
+- 📫 &nbsp;Say hi: [engineering@amsolutions-sea.com](mailto:engineering@amsolutions-sea.com)
 
 ## 🔧 fixin
 
