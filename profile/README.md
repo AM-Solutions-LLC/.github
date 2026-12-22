@@ -51,6 +51,21 @@ Every fixin diagnosis comes from one of our own engines, and each generation is 
 
 <img src="https://raw.githubusercontent.com/AM-Solutions-LLC/.github/main/profile/assets/engines.svg" width="100%" alt="fixin diagnosis engines, oldest to newest: Ruby 3.9, Sapphire 4.3 and 4.8, Emerald 5.0 and 5.3, and Amethyst 6.0, the engine shipping now." />
 
+## 🗂️ Showcases
+
+Every part of fixin has a presentation repo: what it does, how it's built, and a few short excerpts of the code. The source code itself stays private.
+
+| Showcase | What's inside |
+|---|---|
+| [**fixin-showcase**](https://github.com/AM-Solutions-LLC/fixin-showcase) | The big picture: the four apps, how they fit together, the engines |
+| [**fixin-ios-showcase**](https://github.com/AM-Solutions-LLC/fixin-ios-showcase) | fixin for iPhone and iPad: Swift, SwiftUI, Core ML and the App Clip |
+| [**fixin-android-showcase**](https://github.com/AM-Solutions-LLC/fixin-android-showcase) | fixin for Android: Flutter, TensorFlow Lite and a signed APK for every build |
+| [**fixin-core-showcase**](https://github.com/AM-Solutions-LLC/fixin-core-showcase) | fixin Core for Windows: offline diagnosis and the service manuals you own |
+| [**fixin-web-showcase**](https://github.com/AM-Solutions-LLC/fixin-web-showcase) | fixin Web, and the API every app shares |
+| [**fixin-engines-showcase**](https://github.com/AM-Solutions-LLC/fixin-engines-showcase) | The Ruby to Amethyst engines, and how a new one reaches a device |
+| [**fixin-admin-showcase**](https://github.com/AM-Solutions-LLC/fixin-admin-showcase) | The in-house tools for engines, repair guides and accounts |
+| [**fixin-simulators-showcase**](https://github.com/AM-Solutions-LLC/fixin-simulators-showcase) | A software car for testing OBD-II support at a desk |
+
 ## 🧭 Also from AM Solutions
 
 - **fixin Community**: ask questions, share fixes.
