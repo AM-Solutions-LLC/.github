@@ -18,6 +18,7 @@ So we build **fixin** end to end: the iPhone, Android, Windows and web apps, the
 
 - 📍 &nbsp;Based in: Seattle, WA
 - 🔧 &nbsp;Flagship: **fixin**, repair diagnosis from a photo
+- 🛣️ &nbsp;New: **OneLane**, a Mac app for slow connections, coming soon
 - 🧠 &nbsp;Focus: on-device ML, computer vision and cross-platform apps
 - 👤 &nbsp;Founder: [Matt McLellan](https://github.com/MatthewMcLellan)
 - 📫 &nbsp;Say hi: [engineering@amsolutions-sea.com](mailto:engineering@amsolutions-sea.com)
@@ -51,9 +52,20 @@ Every fixin diagnosis comes from one of our own engines, and each generation is 
 
 <img src="https://raw.githubusercontent.com/AM-Solutions-LLC/.github/main/profile/assets/engines.svg" width="100%" alt="fixin diagnosis engines, oldest to newest: Ruby 3.9, Sapphire 4.3 and 4.8, Emerald 5.0 and 5.3, and Amethyst 6.0, the engine shipping now." />
 
+## 🛣️ OneLane
+
+> **Pick the apps that get the internet. Everything else waits.**
+
+OneLane is our Mac app for slow or limited connections, like a phone hotspot. Tick the one or two apps you need, flip the switch, and background syncing stops using your signal. It can turn itself on when you join a hotspot, shows how much data each app uses, and stops at a data limit you choose. If OneLane quits, every app gets its internet back. It's coming soon to the Mac, for macOS 15 or later.
+
+<p>
+  <a href="https://one-lane.app"><img src="https://img.shields.io/badge/Get_an_email_when_it's_out-one--lane.app-3E48DA?style=flat-square" alt="Get an email when OneLane is out, at one-lane.app" /></a>
+  <a href="https://github.com/AM-Solutions-LLC/onelane-showcase"><img src="https://img.shields.io/badge/Showcase-onelane--showcase-24292F?style=flat-square&logo=github&logoColor=white" alt="OneLane showcase repo" /></a>
+</p>
+
 ## 🗂️ Showcases
 
-Every part of fixin has a presentation repo: what it does, how it's built, and a few short excerpts of the code. The source code itself stays private.
+Each part of fixin, and OneLane, has a presentation repo: what it does, how it's built, and, for fixin, a few short excerpts of the code. The source code itself stays private.
 
 | Showcase | What's inside |
 |---|---|
@@ -65,6 +77,7 @@ Every part of fixin has a presentation repo: what it does, how it's built, and a
 | [**fixin-engines-showcase**](https://github.com/AM-Solutions-LLC/fixin-engines-showcase) | The Ruby to Amethyst engines, and how a new one reaches a device |
 | [**fixin-admin-showcase**](https://github.com/AM-Solutions-LLC/fixin-admin-showcase) | The in-house tools for engines, repair guides and accounts |
 | [**fixin-simulators-showcase**](https://github.com/AM-Solutions-LLC/fixin-simulators-showcase) | A software car for testing OBD-II support at a desk |
+| [**onelane-showcase**](https://github.com/AM-Solutions-LLC/onelane-showcase) | OneLane for Mac: pick the apps that get the internet |
 
 ## 🧭 Also from AM Solutions
 
